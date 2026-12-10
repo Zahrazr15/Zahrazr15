@@ -195,26 +195,15 @@ Participating in technology competitions and collaborative projects.
 
 ---
 
-
 <div align="center">
 
 ### 🐍 Watch My Contributions!
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Zahrazr15/Zahrazr15/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Zahrazr15/Zahrazr15/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/Zahrazr15/Zahrazr15/output/github-contribution-grid-snake.svg"
-    width="100%"
-  />
-</picture>
+<img
+  src="https://raw.githubusercontent.com/Zahrazr15/Zahrazr15/output/github-contribution-grid-snake.gif"
+  alt="GitHub Contribution Snake"
+  width="100%"
+/>
 
 </div>
 
