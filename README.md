@@ -1,22 +1,20 @@
-&#x20;\<!-- HEADER -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:2563EB,50:7C3AED,100\:DB2777&text=Zahratur%20Ramadhani&fontSize=48&fontColor=ffffff&fontAlignY=45&desc=Information%20Technology%20Education%20Student&descAlignY=65&descSize=16&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:2563EB,50:7C3AED,100\:DB2777\&text=Zahratur%20Ramadhani\&fontSize=48\&fontColor=ffffff\&fontAlignY=45\&desc=Information%20Technology%20Education%20Student\&descAlignY=65\&descSize=16\&animation=fadeIn)" width="100%" />
+<img src="./header.svg" width="100%" alt="Zahratur Ramadhani - Software Development Enthusiast" />
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Software+Development+Enthusiast+%F0%9F%92%BB;Web+Developer+%F0%9F%8C%90;Software+Quality+Assurance+%F0%9F%A7%AA;System+Analysis+Enthusiast+%E2%9A%99%EF%B8%8F;Always+Learning%2C+Always+Building+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Software+Development+Enthusiast+%F0%9F%92%BB;Web+Developer+%F0%9F%8C%90;Software+Quality+Assurance+%F0%9F%A7%AA;System+Analysis+Enthusiast+%E2%9A%99%EF%B8%8F;Always+Learning%2C+Always+Building+%E2%9C%A8)" alt="Typing SVG" />
-\</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=EC4899&center=true&vCenter=true&width=600&lines=Curious+by+nature.+Building+with+purpose.;Exploring+ideas+through+technology.;Turning+problems+into+digital+solutions.;Always+learning%2C+always+creating." alt="Typing SVG" />
 
-\<br/>
+<br/>
 
-*Turning ideas into functional software and meaningful digital solutions.*
+<a href="https://github.com/Zahrazr15?tab=repositories">
+  <img src="https://img.shields.io/badge/%E2%9C%A6%20Explore_My_Repositories-EC4899?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/zahratur-ramadhani-145a61320/">
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-FFD166?style=for-the-badge&logo=linkedin&logoColor=292435" />
+</a>
 
-
-\
-
-
-\</div>
+</div>
 
 ---
 
