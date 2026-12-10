@@ -14,17 +14,17 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
+    timeout-minutes: 5
 
     steps:
-      - name: Generate Snake
+      - name: Generate GitHub Contribution Snake
         uses: Platane/snk@v3
         with:
           github_user_name: Zahrazr15
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23F9A8D4&color_dots=%2318171B,%2327222B,%233A303A,%235C4054,%23713B61
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23FDE68A&color_dots=%230D1117,%231F2937,%233A3040,%235C4054,%23713B61
+            dist/github-contribution-grid-snake.gif?color_snake=%23F9A8D4&color_dots=%2318171B,%2327222B,%233A303A,%235C4054,%23713B61&color_background=%230D1117
 
-      - name: Publish Snake
+      - name: Publish Snake to Output Branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
